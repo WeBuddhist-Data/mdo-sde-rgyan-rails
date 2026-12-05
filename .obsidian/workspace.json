@@ -182,7 +182,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 537.2415771484375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -197,7 +197,7 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "e3728a47f47d75d3",
+  "active": "15014ceefa497d3c",
   "lastOpenFiles": [
     "2-RAILS/Sections/Raw/toc-tree/zhenphen.md",
     "2-RAILS/Sections/Raw/toc-tree/thogme.md",
